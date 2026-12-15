@@ -20,6 +20,11 @@ const val MAX_RECURSION_DEPTH = 64
 
 class RecursionDetectedException(val fieldName: String) : RuntimeException()
 
+val FIELD_TYPES = setOf(
+    BaseTypes.INT, BaseTypes.DOUBLE, BaseTypes.FLOAT, BaseTypes.LONG,
+    BaseTypes.STRING, BaseTypes.CHAR, BaseTypes.BOOLEAN, BaseTypes.ENUM
+)
+
 fun processValue(
     recursionDepth: Int,
     className: String,
@@ -48,11 +53,7 @@ fun processValue(
             throw RecursionDetectedException(reference.name)
         }
         val currentManager = convertToMyField(reference, parentReference, className)
-        if (type in listOf(
-                BaseTypes.INT, BaseTypes.DOUBLE, BaseTypes.FLOAT,
-                BaseTypes.LONG, BaseTypes.STRING, BaseTypes.BOOLEAN, BaseTypes.ENUM
-            )
-        ) {
+        if (type in FIELD_TYPES) {
             return currentManager
         }
 

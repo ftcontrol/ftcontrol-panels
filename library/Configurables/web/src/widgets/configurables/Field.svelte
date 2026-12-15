@@ -45,7 +45,7 @@
     <span></span>
   </div>
 {/if}
-{#if [Types.INT, Types.LONG, Types.DOUBLE, Types.FLOAT, Types.STRING].includes(item.type)}
+{#if [Types.INT, Types.LONG, Types.DOUBLE, Types.FLOAT, Types.STRING, Types.CHAR].includes(item.type)}
   <div style="--indent: {indent};">
     <p style="margin-top: 0.75rem;">{item.fieldName}</p>
     <StringInput

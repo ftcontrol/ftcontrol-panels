@@ -80,6 +80,10 @@ export function stringValidator(value: string): boolean {
   return typeof value === "string"
 }
 
+export function charValidator(value: string): boolean {
+  return stringValidator(value) && value.length === 1
+}
+
 export function anyValidator(type: Types) {
   switch (type) {
     case Types.INT:
@@ -92,6 +96,8 @@ export function anyValidator(type: Types) {
       return floatValidator
     case Types.STRING:
       return stringValidator
+    case Types.CHAR:
+      return charValidator
     default:
       return stringValidator
   }

@@ -32,6 +32,10 @@ fun convertValue(value: String, type: BaseTypes, enumConstants: Array<out Any>?)
             value
         }
 
+        BaseTypes.CHAR -> {
+            value.single()
+        }
+
         BaseTypes.BOOLEAN -> {
             value.toBoolean()
         }

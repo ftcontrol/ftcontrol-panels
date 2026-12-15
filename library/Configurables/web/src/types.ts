@@ -2,6 +2,7 @@ export enum Types {
   INT = "INT",
   DOUBLE = "DOUBLE",
   STRING = "STRING",
+  CHAR = "CHAR",
   BOOLEAN = "BOOLEAN",
   FLOAT = "FLOAT",
   LONG = "LONG",
