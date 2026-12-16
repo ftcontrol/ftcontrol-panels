@@ -111,9 +111,10 @@ object ClassFinder {
     fun findClasses(
         shouldKeepFilter: (clazz: Class<*>) -> Boolean = { true },
     ): List<ClassEntry> {
+        val classLoader = ClassFinder::class.java.classLoader
         val processedClassNames = allClasses.mapNotNull {
             try {
-                val clazz = Class.forName(it.className)
+                val clazz = Class.forName(it.className, false, classLoader)
                 val shouldKeep = shouldKeepFilter(clazz)
                 if (!shouldKeep) {
                     return@mapNotNull null
