@@ -98,7 +98,7 @@
               onclick={() => {
                 selectOpMode(opMode)
                 close()
-              }}>{opMode.name} / {opMode.description}</button
+              }}>{opMode.description ? `${opMode.name} / ${opMode.description}` : opMode.name}</button
             >
           </div>
         {/each}
