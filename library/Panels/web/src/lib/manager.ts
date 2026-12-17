@@ -13,7 +13,7 @@ export const panelsConfig: PluginConfig = {
   websiteURL: "https://panels.bylazar.com",
   mavenURL: "https://mymaven.bylazar.com/releases",
   packageString: "com.bylazar:panels:<VERSION>",
-  version: "1.0.9",
+  version: "1.0.10",
   pluginsCoreVersion: "1.1.44",
   author: "Lazar",
   manager: "",
@@ -21,6 +21,11 @@ export const panelsConfig: PluginConfig = {
   templates: [],
   includedPluginsIDs: [],
   changelog: [
+    {
+      version: "1.0.10",
+      release_date: "17.12.2026",
+      changes: [{ type: "fixed", description: "Skip static initialization when ClassFinder scans app classes, so class scanning no longer runs app static initializers during Panels startup", upgrading: "Update Panels to 1.0.10 or FullPanels to 1.0.21. Frontend core compatibility remains 1.1.44." }],
+    },
     {
       version: "1.0.9",
       release_date: "7.11.2026",

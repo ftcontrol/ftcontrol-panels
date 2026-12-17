@@ -3,6 +3,233 @@ import { type PluginConfig } from "ftc-panels"
 
 export const simpleModules: PluginConfig[] = [
   {
+    "id": "com.bylazar.themes",
+    "name": "Themes",
+    "letterName": "T",
+    "description": "Plugin for Panels that implements custom theming with saving and preset sharing.",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.themes/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:themes:<VERSION>",
+    "version": "1.0.5",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Theme Manager",
+        "filepath": "src/widgets/Color.svelte"
+      },
+      {
+        "type": "navlet",
+        "id": "Colors Preview",
+        "filepath": "src/navlets/Preview.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.telemetry",
+    "name": "Telemetry",
+    "letterName": "T",
+    "description": "Text-Based Telemetry",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.telemetry/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:telemetry:<VERSION>",
+    "version": "1.0.7",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Telemetry",
+        "filepath": "src/widgets/Telemetry.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.7",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.6",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "23.10.2025",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Support for addLine",
+            "upgrading": ""
+          },
+          {
+            "type": "added",
+            "description": "Support for setMsTransmissionInterval",
+            "upgrading": ""
+          },
+          {
+            "type": "fixed",
+            "description": "Telemetry fails to process %% formatter",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "04.09.2025",
+        "changes": [
+          {
+            "type": "added",
+            "description": "FTC Style telemetry & Joined Wrapper",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "com.bylazar.battery",
     "name": "Battery",
     "letterName": "B",
@@ -69,296 +296,6 @@ export const simpleModules: PluginConfig[] = [
           {
             "type": "other",
             "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.camerastream",
-    "name": "Camera Stream",
-    "letterName": "CS",
-    "description": "Webcam stream utils for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.camerastream/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:camerastream:<VERSION>",
-    "version": "1.0.2",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Camera Stream",
-        "filepath": "src/navlets/CameraStream.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.2",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.capture",
-    "name": "Capture",
-    "letterName": "C",
-    "description": "Capture Plugin for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.capture/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:capture:<VERSION>",
-    "version": "1.0.5",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Capture",
-        "filepath": "src/widgets/Capture.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.5",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.configurables",
-    "name": "Configurables",
-    "letterName": "C",
-    "description": "Configurable variables for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.configurables/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:configurables:<VERSION>",
-    "version": "1.0.8",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Configurables",
-        "filepath": "src/widgets/configurables/Configurables.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "ChangedConfigurables",
-        "filepath": "src/widgets/changed/ChangedConfigurables.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "manager": "src/manager.ts",
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.8",
-        "release_date": "17.12.2026",
-        "changes": [
-          {
-            "type": "added",
-            "description": "Added search to the Configurables widget, filtering by class title or field name (issue #31)",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.7",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "added",
-            "description": "Sloth-aware configurable scanning and unloading, with class-based refresh APIs, contributed by Oscar Chevalier (@Froze-N-Milk) via PR #15",
-            "upgrading": "Use refreshClass(Class) in Java or refreshClass(KClass) in Kotlin; add the Dairy releases repository to resolve Sloth dependencies."
-          }
-        ]
-      },
-      {
-        "version": "1.0.6",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.5",
-        "release_date": "6.12.2025",
-        "changes": [
-          {
-            "type": "added",
-            "description": "Added sorter annotation",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "31.08.2025",
-        "changes": [
-          {
-            "type": "docs",
-            "description": "One page docs",
             "upgrading": ""
           }
         ]
@@ -547,6 +484,217 @@ export const simpleModules: PluginConfig[] = [
     ]
   },
   {
+    "id": "com.bylazar.graph",
+    "name": "Graph",
+    "letterName": "G",
+    "description": "Graphs for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.graph",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:graph:<VERSION>",
+    "version": "1.0.6",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Graph",
+        "filepath": "src/widgets/Graph.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Overview",
+        "filepath": "src/docs/Overview.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.6",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "8.10.2025",
+        "changes": [
+          {
+            "type": "changed",
+            "description": "Graph Rewrite",
+            "upgrading": ""
+          },
+          {
+            "type": "deprecated",
+            "description": "Removed GraphManager",
+            "upgrading": "Change your code to only use Telemetry for printing graph variables."
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "docs",
+            "description": "Basic docs",
+            "upgrading": ""
+          },
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.lights",
+    "name": "Lights",
+    "letterName": "L",
+    "description": "Gobilda Light-Based Telemetry",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.lights/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:lights:<VERSION>",
+    "version": "1.0.5",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Lights",
+        "filepath": "src/widgets/Lights.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "com.bylazar.field",
     "name": "Field",
     "letterName": "F",
@@ -554,7 +702,7 @@ export const simpleModules: PluginConfig[] = [
     "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.field/",
     "mavenURL": "https://mymaven.bylazar.com/releases",
     "packageString": "com.bylazar:field:<VERSION>",
-    "version": "1.0.10",
+    "version": "1.0.11",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
     "manager": "src/manager.ts",
@@ -573,6 +721,17 @@ export const simpleModules: PluginConfig[] = [
     "templates": [],
     "includedPluginsIDs": [],
     "changelog": [
+      {
+        "version": "1.0.11",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Added cursor heading rotation for rectangles, lines, and images via setCursorHeading, setCursorHeadingDegrees, and the cursorHeading property (issue #17)",
+            "upgrading": "Update Field to 1.0.11 or FullPanels to 1.0.21."
+          }
+        ]
+      },
       {
         "version": "1.0.10",
         "release_date": "3.10.2026",
@@ -684,6 +843,421 @@ export const simpleModules: PluginConfig[] = [
           {
             "type": "docs",
             "description": "Removed test docs page",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.gamepad",
+    "name": "Gamepad",
+    "letterName": "G",
+    "description": "Gamepad Plugin for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.gamepad/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:gamepad:<VERSION>",
+    "version": "1.0.6",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "First Gamepad",
+        "filepath": "src/widgets/FirstGamepad.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "Second Gamepad",
+        "filepath": "src/widgets/SecondGamepad.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "Combined Gamepad",
+        "filepath": "src/widgets/CombinedGamepad.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.6",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "31.08.2025",
+        "changes": [
+          {
+            "type": "fixed",
+            "description": "Fixed gamepad front asset",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.limelightproxy",
+    "name": "Limelight Proxy",
+    "letterName": "LLP",
+    "description": "Limelight Proxy for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.limelightproxy/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:limelightproxy:<VERSION>",
+    "version": "1.0.6",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "CameraStream",
+        "filepath": "src/widgets/CameraStream.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "Dashboard",
+        "filepath": "src/widgets/Dashboard.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "Stats",
+        "filepath": "src/widgets/Stats.svelte"
+      },
+      {
+        "type": "navlet",
+        "id": "Temperature",
+        "filepath": "src/navlets/Temperature.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.6",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "6.12.2025",
+        "changes": [
+          {
+            "type": "fixed",
+            "description": "Fixed issue with camera proxy crashing the app.",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.camerastream",
+    "name": "Camera Stream",
+    "letterName": "CS",
+    "description": "Webcam stream utils for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.camerastream/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:camerastream:<VERSION>",
+    "version": "1.0.2",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Camera Stream",
+        "filepath": "src/navlets/CameraStream.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.2",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.opmodecontrol",
+    "name": "OpMode Control",
+    "letterName": "OC",
+    "description": "OpMode Control for FTC Robots",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.opmodecontrol/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:opmodecontrol:<VERSION>",
+    "version": "1.0.6",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "manager": "src/manager.ts",
+    "components": [
+      {
+        "type": "widget",
+        "id": "OpModes Control",
+        "filepath": "src/control/ControlWidget.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "OpModes Timer",
+        "filepath": "src/control/TimerWidget.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.6",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Added Utility OpMode support, listing utilities separately with their descriptions",
+            "upgrading": ""
+          },
+          {
+            "type": "fixed",
+            "description": "Hide the empty description separator for Utility OpModes without a description",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.5",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Sloth-aware OpMode discovery and list updates after class loading and unloading, contributed by Oscar Chevalier (@Froze-N-Milk) via PR #15",
+            "upgrading": "Add the Dairy releases repository to resolve Sloth dependencies."
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
+        "release_date": "3.10.2026",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
+            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
+          }
+        ]
+      },
+      {
+        "version": "1.0.3",
+        "release_date": "1.11.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated Panels Core to 1.0.4",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "9.09.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
             "upgrading": ""
           }
         ]
@@ -830,8 +1404,23 @@ export const simpleModules: PluginConfig[] = [
         "changes": [
           {
             "type": "added",
-            "description": "Updated Configurables to 1.0.8 with search by class title or field name (issue #31)",
-            "upgrading": "Update FullPanels to 1.0.21."
+            "description": "Updated Configurables to 1.0.8 with search by class title or field name (issue #31) and support for Char, boxed Character, and CharArray configurable fields",
+            "upgrading": ""
+          },
+          {
+            "type": "added",
+            "description": "Updated Field to 1.0.11 with cursor heading rotation for rectangles, lines, and images (issue #17)",
+            "upgrading": ""
+          },
+          {
+            "type": "added",
+            "description": "Updated OpModeControl to 1.0.6 with Utility OpMode support and cleaner Utility labels",
+            "upgrading": ""
+          },
+          {
+            "type": "fixed",
+            "description": "Updated Panels core to 1.0.10 so class scanning no longer runs static initializers in app classes",
+            "upgrading": "Update FullPanels to 1.0.21. Frontend core compatibility remains 1.1.44."
           }
         ]
       },
@@ -1089,33 +1678,18 @@ export const simpleModules: PluginConfig[] = [
     ]
   },
   {
-    "id": "com.bylazar.gamepad",
-    "name": "Gamepad",
-    "letterName": "G",
-    "description": "Gamepad Plugin for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.gamepad/",
+    "id": "com.bylazar.utils",
+    "name": "Utils",
+    "letterName": "U",
+    "description": "Utils for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.utils/",
     "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:gamepad:<VERSION>",
+    "packageString": "com.bylazar:utils:<VERSION>",
     "version": "1.0.6",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
     "manager": "src/manager.ts",
     "components": [
-      {
-        "type": "widget",
-        "id": "First Gamepad",
-        "filepath": "src/widgets/FirstGamepad.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "Second Gamepad",
-        "filepath": "src/widgets/SecondGamepad.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "Combined Gamepad",
-        "filepath": "src/widgets/CombinedGamepad.svelte"
-      },
       {
         "type": "docs",
         "id": "Homepage",
@@ -1174,413 +1748,97 @@ export const simpleModules: PluginConfig[] = [
         "release_date": "31.08.2025",
         "changes": [
           {
-            "type": "fixed",
-            "description": "Fixed gamepad front asset",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.graph",
-    "name": "Graph",
-    "letterName": "G",
-    "description": "Graphs for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.graph",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:graph:<VERSION>",
-    "version": "1.0.6",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Graph",
-        "filepath": "src/widgets/Graph.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Overview",
-        "filepath": "src/docs/Overview.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.6",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.5",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "8.10.2025",
-        "changes": [
-          {
-            "type": "changed",
-            "description": "Graph Rewrite",
-            "upgrading": ""
-          },
-          {
-            "type": "deprecated",
-            "description": "Removed GraphManager",
-            "upgrading": "Change your code to only use Telemetry for printing graph variables."
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
             "type": "docs",
-            "description": "Basic docs",
+            "description": "One page docs",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "release_date": "27.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "Updated ftc-panels to 1.1.44",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "release_date": "26.08.2025",
+        "changes": [
+          {
+            "type": "other",
+            "description": "First release",
+            "upgrading": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "com.bylazar.configurables",
+    "name": "Configurables",
+    "letterName": "C",
+    "description": "Configurable variables for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.configurables/",
+    "mavenURL": "https://mymaven.bylazar.com/releases",
+    "packageString": "com.bylazar:configurables:<VERSION>",
+    "version": "1.0.8",
+    "pluginsCoreVersion": "1.1.44",
+    "author": "Lazar",
+    "components": [
+      {
+        "type": "widget",
+        "id": "Configurables",
+        "filepath": "src/widgets/configurables/Configurables.svelte"
+      },
+      {
+        "type": "widget",
+        "id": "ChangedConfigurables",
+        "filepath": "src/widgets/changed/ChangedConfigurables.svelte"
+      },
+      {
+        "type": "docs",
+        "id": "Homepage",
+        "filepath": "src/docs/Homepage.svelte"
+      }
+    ],
+    "manager": "src/manager.ts",
+    "templates": [],
+    "includedPluginsIDs": [],
+    "changelog": [
+      {
+        "version": "1.0.8",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Added search to the Configurables widget, filtering by class title or field name (issue #31)",
             "upgrading": ""
           },
           {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
+            "type": "added",
+            "description": "Added support for Char, boxed Character, and CharArray configurable fields, contributed via PR #34",
             "upgrading": ""
           }
         ]
       },
       {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.lights",
-    "name": "Lights",
-    "letterName": "L",
-    "description": "Gobilda Light-Based Telemetry",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.lights/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:lights:<VERSION>",
-    "version": "1.0.5",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Lights",
-        "filepath": "src/widgets/Lights.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.5",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.limelightproxy",
-    "name": "Limelight Proxy",
-    "letterName": "LLP",
-    "description": "Limelight Proxy for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.limelightproxy/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:limelightproxy:<VERSION>",
-    "version": "1.0.6",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "CameraStream",
-        "filepath": "src/widgets/CameraStream.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "Dashboard",
-        "filepath": "src/widgets/Dashboard.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "Stats",
-        "filepath": "src/widgets/Stats.svelte"
-      },
-      {
-        "type": "navlet",
-        "id": "Temperature",
-        "filepath": "src/navlets/Temperature.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.6",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.5",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "6.12.2025",
-        "changes": [
-          {
-            "type": "fixed",
-            "description": "Fixed issue with camera proxy crashing the app.",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.opmodecontrol",
-    "name": "OpMode Control",
-    "letterName": "OC",
-    "description": "OpMode Control for FTC Robots",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.opmodecontrol/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:opmodecontrol:<VERSION>",
-    "version": "1.0.5",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "OpModes Control",
-        "filepath": "src/control/ControlWidget.svelte"
-      },
-      {
-        "type": "widget",
-        "id": "OpModes Timer",
-        "filepath": "src/control/TimerWidget.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.5",
+        "version": "1.0.7",
         "release_date": "3.10.2026",
         "changes": [
           {
             "type": "added",
-            "description": "Sloth-aware OpMode discovery and list updates after class loading and unloading, contributed by Oscar Chevalier (@Froze-N-Milk) via PR #15",
-            "upgrading": "Add the Dairy releases repository to resolve Sloth dependencies."
+            "description": "Sloth-aware configurable scanning and unloading, with class-based refresh APIs, contributed by Oscar Chevalier (@Froze-N-Milk) via PR #15",
+            "upgrading": "Use refreshClass(Class) in Java or refreshClass(KClass) in Kotlin; add the Dairy releases repository to resolve Sloth dependencies."
           }
         ]
       },
       {
-        "version": "1.0.4",
+        "version": "1.0.6",
         "release_date": "3.10.2026",
         "changes": [
           {
@@ -1591,7 +1849,18 @@ export const simpleModules: PluginConfig[] = [
         ]
       },
       {
-        "version": "1.0.3",
+        "version": "1.0.5",
+        "release_date": "6.12.2025",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Added sorter annotation",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.4",
         "release_date": "1.11.2025",
         "changes": [
           {
@@ -1602,12 +1871,23 @@ export const simpleModules: PluginConfig[] = [
         ]
       },
       {
-        "version": "1.0.2",
+        "version": "1.0.3",
         "release_date": "9.09.2025",
         "changes": [
           {
             "type": "other",
             "description": "Updated SDK to 11.0.0",
+            "upgrading": ""
+          }
+        ]
+      },
+      {
+        "version": "1.0.2",
+        "release_date": "31.08.2025",
+        "changes": [
+          {
+            "type": "docs",
+            "description": "One page docs",
             "upgrading": ""
           }
         ]
@@ -1732,140 +2012,13 @@ export const simpleModules: PluginConfig[] = [
     ]
   },
   {
-    "id": "com.bylazar.telemetry",
-    "name": "Telemetry",
-    "letterName": "T",
-    "description": "Text-Based Telemetry",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.telemetry/",
+    "id": "com.bylazar.capture",
+    "name": "Capture",
+    "letterName": "C",
+    "description": "Capture Plugin for Panels",
+    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.capture/",
     "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:telemetry:<VERSION>",
-    "version": "1.0.7",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "widget",
-        "id": "Telemetry",
-        "filepath": "src/widgets/Telemetry.svelte"
-      },
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.7",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.6",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.5",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "23.10.2025",
-        "changes": [
-          {
-            "type": "added",
-            "description": "Support for addLine",
-            "upgrading": ""
-          },
-          {
-            "type": "added",
-            "description": "Support for setMsTransmissionInterval",
-            "upgrading": ""
-          },
-          {
-            "type": "fixed",
-            "description": "Telemetry fails to process %% formatter",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "04.09.2025",
-        "changes": [
-          {
-            "type": "added",
-            "description": "FTC Style telemetry & Joined Wrapper",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.themes",
-    "name": "Themes",
-    "letterName": "T",
-    "description": "Plugin for Panels that implements custom theming with saving and preset sharing.",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.themes/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:themes:<VERSION>",
+    "packageString": "com.bylazar:capture:<VERSION>",
     "version": "1.0.5",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
@@ -1873,13 +2026,8 @@ export const simpleModules: PluginConfig[] = [
     "components": [
       {
         "type": "widget",
-        "id": "Theme Manager",
-        "filepath": "src/widgets/Color.svelte"
-      },
-      {
-        "type": "navlet",
-        "id": "Colors Preview",
-        "filepath": "src/navlets/Preview.svelte"
+        "id": "Capture",
+        "filepath": "src/widgets/Capture.svelte"
       },
       {
         "type": "docs",
@@ -1930,107 +2078,6 @@ export const simpleModules: PluginConfig[] = [
           {
             "type": "other",
             "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.1",
-        "release_date": "27.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated ftc-panels to 1.1.44",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.0",
-        "release_date": "26.08.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "First release",
-            "upgrading": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "com.bylazar.utils",
-    "name": "Utils",
-    "letterName": "U",
-    "description": "Utils for Panels",
-    "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.utils/",
-    "mavenURL": "https://mymaven.bylazar.com/releases",
-    "packageString": "com.bylazar:utils:<VERSION>",
-    "version": "1.0.6",
-    "pluginsCoreVersion": "1.1.44",
-    "author": "Lazar",
-    "manager": "src/manager.ts",
-    "components": [
-      {
-        "type": "docs",
-        "id": "Homepage",
-        "filepath": "src/docs/Homepage.svelte"
-      }
-    ],
-    "templates": [],
-    "includedPluginsIDs": [],
-    "changelog": [
-      {
-        "version": "1.0.6",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Migrated to Dairy build tooling with explicit versions and official Maven publishing",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.5",
-        "release_date": "3.10.2026",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Built against FTC SDK 12.0.0 with pinned frontend core 1.1.44",
-            "upgrading": "Update the FTC SDK to 12.0.0 and Panels to 1.0.6 or FullPanels to 1.0.15."
-          }
-        ]
-      },
-      {
-        "version": "1.0.4",
-        "release_date": "1.11.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated Panels Core to 1.0.4",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.3",
-        "release_date": "9.09.2025",
-        "changes": [
-          {
-            "type": "other",
-            "description": "Updated SDK to 11.0.0",
-            "upgrading": ""
-          }
-        ]
-      },
-      {
-        "version": "1.0.2",
-        "release_date": "31.08.2025",
-        "changes": [
-          {
-            "type": "docs",
-            "description": "One page docs",
             "upgrading": ""
           }
         ]
@@ -2067,7 +2114,7 @@ export const simpleModules: PluginConfig[] = [
     "websiteURL": "https://panels.bylazar.com",
     "mavenURL": "https://mymaven.bylazar.com/releases",
     "packageString": "com.bylazar:panels:<VERSION>",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
     "manager": "",
@@ -2075,6 +2122,17 @@ export const simpleModules: PluginConfig[] = [
     "templates": [],
     "includedPluginsIDs": [],
     "changelog": [
+      {
+        "version": "1.0.10",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "fixed",
+            "description": "Skip static initialization when ClassFinder scans app classes, so class scanning no longer runs app static initializers during Panels startup",
+            "upgrading": "Update Panels to 1.0.10 or FullPanels to 1.0.21. Frontend core compatibility remains 1.1.44."
+          }
+        ]
+      },
       {
         "version": "1.0.9",
         "release_date": "7.11.2026",

@@ -35,7 +35,10 @@ export const config: PluginConfig = {
     {
       version: "1.0.8",
       release_date: "17.12.2026",
-      changes: [{ type: "added", description: "Added search to the Configurables widget, filtering by class title or field name (issue #31)", upgrading: "" }],
+      changes: [
+        { type: "added", description: "Added search to the Configurables widget, filtering by class title or field name (issue #31)", upgrading: "" },
+        { type: "added", description: "Added support for Char, boxed Character, and CharArray configurable fields, contributed via PR #34", upgrading: "" },
+      ],
     },
     {
       version: "1.0.7",

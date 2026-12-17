@@ -8,7 +8,7 @@ export const config: PluginConfig = {
   websiteURL: "https://panels.bylazar.com/docs/com.bylazar.opmodecontrol/",
   mavenURL: "https://mymaven.bylazar.com/releases",
   packageString: "com.bylazar:opmodecontrol:<VERSION>",
-  version: "1.0.5",
+  version: "1.0.6",
   pluginsCoreVersion: "1.1.44",
   author: "Lazar",
   manager: "src/manager.ts",
@@ -32,6 +32,14 @@ export const config: PluginConfig = {
   templates: [],
   includedPluginsIDs: [],
   changelog: [
+    {
+      version: "1.0.6",
+      release_date: "17.12.2026",
+      changes: [
+        { type: "added", description: "Added Utility OpMode support, listing utilities separately with their descriptions", upgrading: "" },
+        { type: "fixed", description: "Hide the empty description separator for Utility OpModes without a description", upgrading: "" },
+      ],
+    },
     {
       version: "1.0.5",
       release_date: "3.10.2026",

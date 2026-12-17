@@ -8,7 +8,7 @@ export const config: PluginConfig = {
   websiteURL: "https://panels.bylazar.com/docs/com.bylazar.field/",
   mavenURL: "https://mymaven.bylazar.com/releases",
   packageString: "com.bylazar:field:<VERSION>",
-  version: "1.0.10",
+  version: "1.0.11",
   pluginsCoreVersion: "1.1.44",
   author: "Lazar",
   manager: "src/manager.ts",
@@ -27,6 +27,11 @@ export const config: PluginConfig = {
   templates: [],
   includedPluginsIDs: [],
   changelog: [
+    {
+      version: "1.0.11",
+      release_date: "17.12.2026",
+      changes: [{ type: "added", description: "Added cursor heading rotation for rectangles, lines, and images via setCursorHeading, setCursorHeadingDegrees, and the cursorHeading property (issue #17)", upgrading: "Update Field to 1.0.11 or FullPanels to 1.0.21." }],
+    },
     {
       version: "1.0.10",
       release_date: "3.10.2026",

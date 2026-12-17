@@ -1,5 +1,5 @@
 val pluginNamespace = "com.bylazar.field"
-val pluginVersion = "1.0.10"
+val pluginVersion = "1.0.11"
 
 plugins {
     id("dev.frozenmilk.android-library") version "12.0.0-1.2.2"

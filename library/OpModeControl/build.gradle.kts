@@ -1,5 +1,5 @@
 val pluginNamespace = "com.bylazar.opmodecontrol"
-val pluginVersion = "1.0.5"
+val pluginVersion = "1.0.6"
 
 plugins {
     id("dev.frozenmilk.android-library") version "12.0.0-1.2.2"

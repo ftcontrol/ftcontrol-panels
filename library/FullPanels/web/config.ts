@@ -106,7 +106,12 @@ export const config: PluginConfig = {
     {
       version: "1.0.21",
       release_date: "17.12.2026",
-      changes: [{ type: "added", description: "Updated Configurables to 1.0.8 with search by class title or field name (issue #31)", upgrading: "Update FullPanels to 1.0.21." }],
+      changes: [
+        { type: "added", description: "Updated Configurables to 1.0.8 with search by class title or field name (issue #31) and support for Char, boxed Character, and CharArray configurable fields", upgrading: "" },
+        { type: "added", description: "Updated Field to 1.0.11 with cursor heading rotation for rectangles, lines, and images (issue #17)", upgrading: "" },
+        { type: "added", description: "Updated OpModeControl to 1.0.6 with Utility OpMode support and cleaner Utility labels", upgrading: "" },
+        { type: "fixed", description: "Updated Panels core to 1.0.10 so class scanning no longer runs static initializers in app classes", upgrading: "Update FullPanels to 1.0.21. Frontend core compatibility remains 1.1.44." },
+      ],
     },
     {
       version: "1.0.20",
