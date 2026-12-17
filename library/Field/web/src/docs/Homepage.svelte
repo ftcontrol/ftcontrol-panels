@@ -30,6 +30,13 @@
 </Paragraph>
 
 <Title level={1}>Guide</Title>
+<Paragraph>
+  Use <code>setCursorHeading(radians)</code> (or
+  <code>setCursorHeadingDegrees(degrees)</code>) to rotate shapes drawn after it
+  is set. Angles are counter-clockwise positive in field coordinates, and shapes
+  rotate around the cursor position. Circles are unaffected because they are
+  symmetric around the cursor.
+</Paragraph>
 <Paragraph>An example class for drawing.</Paragraph>
 
 <CodeBlock language={"kotlin"} code={drawing} />

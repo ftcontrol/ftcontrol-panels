@@ -82,6 +82,8 @@ export type Rectangle = {
   w: number
   h: number
   style?: Style
+  /** Radians, counter-clockwise positive in field coordinates. */
+  rotation?: number
 }
 
 export type Line = {
@@ -91,6 +93,8 @@ export type Line = {
   x2: number
   y2: number
   style?: Style
+  /** Radians, counter-clockwise positive in field coordinates. */
+  rotation?: number
 }
 
 export type ImageDrawable = {
@@ -100,4 +104,6 @@ export type ImageDrawable = {
   w: number
   h: number
   id: string
+  /** Radians, counter-clockwise positive in field coordinates. */
+  rotation?: number
 }

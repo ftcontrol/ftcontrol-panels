@@ -22,9 +22,10 @@ class Drawing {
         )
 
         panelsField.moveCursor(0.0, 0.0) //move cursor
+        panelsField.setCursorHeadingDegrees(45.0) //rotate future shapes (radians via setCursorHeading)
 
         panelsField.circle(r = 2.0)
-        panelsField.line(x2 = 10.0, y2 = 10.0)
+        panelsField.line(x2 = 10.0, y2 = 0.0)
         panelsField.rect(w = 10.0, h = 5.0)
         panelsField.img(w = 10.0, h = 10.0, id = image)
 

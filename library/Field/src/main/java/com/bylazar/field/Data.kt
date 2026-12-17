@@ -33,28 +33,31 @@ data class Circle(
     val style: Style
 ) : Drawable(DrawablesTypes.CIRCLE)
 
-data class Rectangle(
+data class Rectangle @JvmOverloads constructor(
     val x: Double,
     val y: Double,
     val w: Double,
     val h: Double,
-    val style: Style
+    val style: Style,
+    val rotation: Double = 0.0
 ) : Drawable(DrawablesTypes.RECTANGLE)
 
-data class Line(
+data class Line @JvmOverloads constructor(
     val x1: Double,
     val y1: Double,
     val x2: Double,
     val y2: Double,
-    val style: Style
+    val style: Style,
+    val rotation: Double = 0.0
 ) : Drawable(DrawablesTypes.LINE)
 
-data class Image(
+data class Image @JvmOverloads constructor(
     val x: Double,
     val y: Double,
     val w: Double,
     val h: Double,
-    val id: UUID
+    val id: UUID,
+    val rotation: Double = 0.0
 ) : Drawable(DrawablesTypes.IMAGE)
 
 data class FieldPresetParams(

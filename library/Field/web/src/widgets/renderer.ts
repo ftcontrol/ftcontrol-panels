@@ -88,37 +88,49 @@ export class Renderer {
         }
         case DrawableType.RECTANGLE: {
           const s = item.style ?? {}
-          this.drawRectangle(
-            new Distance(item.x),
-            new Distance(item.y),
-            new Distance(item.w),
-            new Distance(item.h),
-            s.fill ?? DEFAULTS.fill,
-            s.outlineFill ?? DEFAULTS.outlineFill,
-            new Distance(s.outlineWidth ?? DEFAULTS.outlineWidth.inches)
+          const x = new Distance(item.x)
+          const y = new Distance(item.y)
+          await this.withItemRotation(x, y, item.rotation, () =>
+            this.drawRectangle(
+              x,
+              y,
+              new Distance(item.w),
+              new Distance(item.h),
+              s.fill ?? DEFAULTS.fill,
+              s.outlineFill ?? DEFAULTS.outlineFill,
+              new Distance(s.outlineWidth ?? DEFAULTS.outlineWidth.inches)
+            )
           )
           break
         }
         case DrawableType.LINE: {
           const s = item.style ?? {}
-          this.drawLine(
-            new Distance(item.x1),
-            new Distance(item.y1),
-            new Distance(item.x2),
-            new Distance(item.y2),
-            s.outlineFill ?? DEFAULTS.outlineFill,
-            new Distance(s.outlineWidth ?? new Distance(0.05).inches)
+          const x1 = new Distance(item.x1)
+          const y1 = new Distance(item.y1)
+          await this.withItemRotation(x1, y1, item.rotation, () =>
+            this.drawLine(
+              x1,
+              y1,
+              new Distance(item.x2),
+              new Distance(item.y2),
+              s.outlineFill ?? DEFAULTS.outlineFill,
+              new Distance(s.outlineWidth ?? new Distance(0.05).inches)
+            )
           )
           break
         }
         case DrawableType.IMAGE: {
-          await this.drawBase64Image(
-            item.id,
-            images[item.id],
-            new Distance(item.x),
-            new Distance(item.y),
-            new Distance(item.w),
-            new Distance(item.h)
+          const x = new Distance(item.x)
+          const y = new Distance(item.y)
+          await this.withItemRotation(x, y, item.rotation, () =>
+            this.drawBase64Image(
+              item.id,
+              images[item.id],
+              x,
+              y,
+              new Distance(item.w),
+              new Distance(item.h)
+            )
           )
           break
         }
@@ -214,6 +226,28 @@ export class Renderer {
       this.dpr * e,
       this.dpr * f
     )
+  }
+
+  private async withItemRotation(
+    anchorX: Distance,
+    anchorY: Distance,
+    rotation: number | undefined,
+    draw: () => void | Promise<void>
+  ): Promise<void> {
+    const theta = rotation ?? 0
+    if (theta === 0) {
+      await draw()
+      return
+    }
+    this.ctx.save()
+    this.ctx.translate(anchorX.pixels, anchorY.pixels)
+    this.ctx.rotate(theta)
+    this.ctx.translate(-anchorX.pixels, -anchorY.pixels)
+    try {
+      await draw()
+    } finally {
+      this.ctx.restore()
+    }
   }
 
   private async getImage(

@@ -38,6 +38,13 @@ class FieldManager() {
 
     var cursorX = 0.0
     var cursorY = 0.0
+
+    /**
+     * Rotation applied to shapes drawn after it is set, in radians,
+     * counter-clockwise positive in field coordinates. Shapes rotate around
+     * the cursor position.
+     */
+    @set:JvmName("setCursorHeadingProperty")
     var cursorHeading = 0.0
     var currentFill = PanelsField.WHITE
     var currentOutlineFill = PanelsField.TRANSPARENT
@@ -52,6 +59,14 @@ class FieldManager() {
     fun moveCursor(x: Double, y: Double) {
         cursorX = x
         cursorY = y
+    }
+
+    fun setCursorHeading(radians: Double) {
+        cursorHeading = radians
+    }
+
+    fun setCursorHeadingDegrees(degrees: Double) {
+        cursorHeading = Math.toRadians(degrees)
     }
 
     fun setFill(fill: String) {
@@ -112,7 +127,8 @@ class FieldManager() {
                 cursorY,
                 x2,
                 y2,
-                currentStyle
+                currentStyle,
+                cursorHeading
             )
         )
     }
@@ -123,7 +139,8 @@ class FieldManager() {
                 cursorX,
                 cursorY,
                 w, h,
-                currentStyle
+                currentStyle,
+                cursorHeading
             )
         )
     }
@@ -155,7 +172,8 @@ class FieldManager() {
                 cursorX,
                 cursorY,
                 w, h,
-                id
+                id,
+                cursorHeading
             )
         )
     }
