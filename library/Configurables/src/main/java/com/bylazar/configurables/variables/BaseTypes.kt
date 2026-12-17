@@ -5,6 +5,7 @@ enum class BaseTypes {
     LONG,
     DOUBLE,
     STRING,
+    CHAR,
     BOOLEAN,
     FLOAT,
     ENUM,
