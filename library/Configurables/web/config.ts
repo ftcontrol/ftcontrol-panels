@@ -8,7 +8,7 @@ export const config: PluginConfig = {
   websiteURL: "https://panels.bylazar.com/docs/com.bylazar.configurables/",
   mavenURL: "https://mymaven.bylazar.com/releases",
   packageString: "com.bylazar:configurables:<VERSION>",
-  version: "1.0.7",
+  version: "1.0.8",
   pluginsCoreVersion: "1.1.44",
   author: "Lazar",
   components: [
@@ -32,6 +32,11 @@ export const config: PluginConfig = {
   templates: [],
   includedPluginsIDs: [],
   changelog: [
+    {
+      version: "1.0.8",
+      release_date: "17.12.2026",
+      changes: [{ type: "added", description: "Added search to the Configurables widget, filtering by class title or field name (issue #31)", upgrading: "" }],
+    },
     {
       version: "1.0.7",
       release_date: "3.10.2026",

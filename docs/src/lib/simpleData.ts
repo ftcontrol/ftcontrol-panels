@@ -262,7 +262,7 @@ export const simpleModules: PluginConfig[] = [
     "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.configurables/",
     "mavenURL": "https://mymaven.bylazar.com/releases",
     "packageString": "com.bylazar:configurables:<VERSION>",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
     "components": [
@@ -286,6 +286,17 @@ export const simpleModules: PluginConfig[] = [
     "templates": [],
     "includedPluginsIDs": [],
     "changelog": [
+      {
+        "version": "1.0.8",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Added search to the Configurables widget, filtering by class title or field name (issue #31)",
+            "upgrading": ""
+          }
+        ]
+      },
       {
         "version": "1.0.7",
         "release_date": "3.10.2026",
@@ -698,7 +709,7 @@ export const simpleModules: PluginConfig[] = [
     "websiteURL": "https://panels.bylazar.com/docs/com.bylazar.fullpanels/",
     "mavenURL": "https://mymaven.bylazar.com/releases",
     "packageString": "com.bylazar:fullpanels:<VERSION>",
-    "version": "1.0.20",
+    "version": "1.0.21",
     "pluginsCoreVersion": "1.1.44",
     "author": "Lazar",
     "manager": "src/manager.ts",
@@ -813,6 +824,17 @@ export const simpleModules: PluginConfig[] = [
       "com.bylazar.camerastream"
     ],
     "changelog": [
+      {
+        "version": "1.0.21",
+        "release_date": "17.12.2026",
+        "changes": [
+          {
+            "type": "added",
+            "description": "Updated Configurables to 1.0.8 with search by class title or field name (issue #31)",
+            "upgrading": "Update FullPanels to 1.0.21."
+          }
+        ]
+      },
       {
         "version": "1.0.20",
         "release_date": "7.11.2026",

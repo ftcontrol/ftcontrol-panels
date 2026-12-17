@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { ExtendedType } from "../../types"
+  import type { ExtendedType } from "../../types"
   import Field from "./Field.svelte"
 
-  let { item, indent = 0 }: { item: ExtendedType; indent: number } = $props()
+  let { item, indent = 0, query = "" }: { item: ExtendedType; indent: number; query?: string } = $props()
 </script>
 
-<Field {item} {indent} />
+<Field {item} {indent} {query} />

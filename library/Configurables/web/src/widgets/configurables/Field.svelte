@@ -10,9 +10,18 @@
 
   import {getContext, tick} from "svelte"
   import type Manager from "../../manager.ts";
+  import { matchesField, matchesText } from "./search.ts";
   const manager = getContext("manager") as Manager
 
-  let { item, indent = 0 }: { item: ExtendedType; indent?: number } = $props()
+  let { item, indent = 0, query = "" }: { item: ExtendedType; indent?: number; query?: string } = $props()
+
+  let searching = $derived(query !== "")
+  let selfMatches = $derived(!searching || matchesText(item.fieldName, query))
+  let visibleCustomValues = $derived.by(() => {
+    if (!item.customValues) return []
+    if (!searching || selfMatches) return item.customValues
+    return item.customValues.filter((value) => matchesField(value, query))
+  })
 
   async function sendFieldUpdate() {
     if (!item.isValid) return
@@ -88,9 +97,9 @@
   </div>
 {/if}
 
-{#if item.customValues}
-  {#if item.customValues.length}
-    <Toggle>
+{#if visibleCustomValues.length}
+  {#key searching}
+    <Toggle defaultOpen={searching}>
       {#snippet trigger({ isOpen })}
         <div style="--indent: {indent};">
           <p><Arrow {isOpen} /> {item.fieldName}</p>
@@ -98,15 +107,13 @@
       {/snippet}
       {#snippet content({ close })}
         <div class="container">
-          {#if item.customValues}
-            {#each item.customValues as value}
-              <FieldHelper item={value} indent={indent + 1} />
-            {/each}
-          {/if}
+          {#each visibleCustomValues as value (value.id)}
+            <FieldHelper item={value} indent={indent + 1} {query} />
+          {/each}
         </div>
       {/snippet}
     </Toggle>
-  {/if}
+  {/key}
 {/if}
 
 

@@ -22,7 +22,7 @@
   </a>
 </div>
 
-<p class="version">v1.0.20</p>
+<p class="version">v1.0.21</p>
 
 <style>
   h2 {
